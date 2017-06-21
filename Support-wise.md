@@ -1,0 +1,2 @@
+We have optional ways of getting support. At this very moment, we have a twitter account, giving you the news of updates you need to know, and support you also need. Our support is quite good. Usually for your question to be answered, it should be around 5-10 minutes minimum to the max 24 hours or maybe more. We like to help our users, inform them what happens, and more.
+At this very moment, we currently do not have Email support. We will try getting that very soon.
